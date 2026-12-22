@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXORA | Budućnost počinje ovde</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080b18;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 9%;
+    background: #0c1021;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #8b5cf6;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background:
+    radial-gradient(circle at center, #29205c 0%, #080b18 65%);
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero p {
+    color: #b8bad0;
+    font-size: 18px;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 15px 32px;
+    background: #8b5cf6;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #6d28d9;
+    transform: scale(1.06);
+}
+
+section {
+    padding: 80px 9%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #141a30;
+    padding: 35px 25px;
+    border-radius: 18px;
+    border: 1px solid #292d49;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #8b5cf6;
+}
+
+.card .emoji {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #c4b5fd;
+}
+
+.card p {
+    color: #aeb3c9;
+    line-height: 1.6;
+}
+
+.about {
+    background: #0e1325;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    color: #888da8;
+    background: #080b18;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+    nav a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">NEXORA.</div>
+    <nav>
+        <a href="#home">Početna</a>
+        <a href="#usluge">Usluge</a>
+        <a href="#about">O nama</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Dobrodošli u <span>NEXORA</span></h1>
+    <p>
+        Istraži svet moderne tehnologije.
+        Ideje pretvaramo u digitalnu budućnost.
+    </p>
+    <button class="btn" onclick="pozdrav()">Istraži više →</button>
+</div>
+
+<section id="usluge">
+    <h2>Šta nudimo?</h2>
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">💻</div>
+            <h3>Web dizajn</h3>
+            <p>Moderni i profesionalni internet sajtovi.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🚀</div>
+            <h3>Inovacije</h3>
+            <p>Nove ideje i tehnologije za budućnost.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎨</div>
+            <h3>Kreativnost</h3>
+            <p>Jedinstven dizajn koji ostavlja utisak.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>O NEXORA projektu</h2>
+    <p style="color:#b8bad0; line-height:1.8;">
+        NEXORA je mesto gde se spajaju kreativnost,
+        tehnologija i inovacije. Naša misija je
+        da digitalni svet učinimo zanimljivijim.
+    </p>
+</section>
+
+<footer>
+    © 2026 NEXORA. Sva prava zadržana.
+</footer>
+
+<script>
+function pozdrav() {
+    alert("Dobrodošao u NEXORA svet! 🚀");
+}
+</script>
+
+</body>
+</html>
